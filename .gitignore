@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+.DS_Store
+
+# Downloaded papers and their lockfile — local working data, not source.
+papers/
